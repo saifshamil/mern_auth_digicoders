@@ -9,7 +9,10 @@ app.use(cors())
 
 
 const userRouter = require('./routes/userRoutes')
+const productRouter = require('./routes/productRoute')
+
 app.use('/api/user',userRouter)
+app.use('/api/product', productRouter)
 
 const port = process.env.PORT || 3000
 
